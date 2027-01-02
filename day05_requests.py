@@ -2,7 +2,7 @@ import requests
 attempt = 0
 while attempt < 3:
     try:
-        r = requests.get("https://httpbin.org/json", timeout=0.001)
+        r = requests.get("https://httpbin.org/json", timeout=5)
         print (r.status_code)
         print (r.json()["slideshow"]["title"])
         break
